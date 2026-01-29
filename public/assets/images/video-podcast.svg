@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect fill="#F7F3EB" width="600" height="800"/>
+  <!-- Video frame -->
+  <rect x="80" y="200" width="440" height="300" fill="#2C2416" rx="10"/>
+  <rect x="90" y="210" width="420" height="280" fill="#1A1612" rx="5"/>
+  <!-- Play button -->
+  <circle cx="300" cy="350" r="50" fill="#D4C4A8" opacity="0.9"/>
+  <polygon points="285,325 285,375 330,350" fill="#2C2416"/>
+  <!-- Waveform -->
+  <g fill="#D4C4A8" opacity="0.6">
+    <rect x="120" y="550" width="8" height="40" rx="4"/>
+    <rect x="140" y="530" width="8" height="80" rx="4"/>
+    <rect x="160" y="545" width="8" height="50" rx="4"/>
+    <rect x="180" y="520" width="8" height="100" rx="4"/>
+    <rect x="200" y="540" width="8" height="60" rx="4"/>
+    <rect x="220" y="525" width="8" height="90" rx="4"/>
+    <rect x="240" y="550" width="8" height="40" rx="4"/>
+    <rect x="260" y="535" width="8" height="70" rx="4"/>
+    <rect x="280" y="515" width="8" height="110" rx="4"/>
+    <rect x="300" y="540" width="8" height="60" rx="4"/>
+    <rect x="320" y="525" width="8" height="90" rx="4"/>
+    <rect x="340" y="550" width="8" height="40" rx="4"/>
+    <rect x="360" y="530" width="8" height="80" rx="4"/>
+    <rect x="380" y="545" width="8" height="50" rx="4"/>
+    <rect x="400" y="535" width="8" height="70" rx="4"/>
+    <rect x="420" y="550" width="8" height="40" rx="4"/>
+    <rect x="440" y="540" width="8" height="60" rx="4"/>
+    <rect x="460" y="555" width="8" height="30" rx="4"/>
+  </g>
+  <!-- Title -->
+  <text x="300" y="680" font-family="Georgia, serif" font-size="28" fill="#5C5344" text-anchor="middle" font-style="italic">Video Ký Ức</text>
+  <text x="300" y="720" font-family="Arial, sans-serif" font-size="14" fill="#8A8070" text-anchor="middle">Giữ lại giọng nói, không chỉ hình ảnh</text>
+</svg>

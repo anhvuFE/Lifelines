@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect fill="#F7F3EB" width="600" height="800"/>
+  <!-- Phone outline -->
+  <rect x="180" y="100" width="240" height="480" fill="#2C2416" rx="30"/>
+  <rect x="190" y="130" width="220" height="420" fill="#D4C4A8" rx="5"/>
+  <!-- Photo inside phone -->
+  <rect x="210" y="180" width="180" height="220" fill="#E8DFD0"/>
+  <circle cx="300" cy="270" r="40" fill="#B8A898" opacity="0.7"/>
+  <text x="300" y="280" font-family="Georgia, serif" font-size="24" fill="#5C5344" text-anchor="middle">1965</text>
+  <!-- AR scan lines -->
+  <g stroke="#A65D3F" stroke-width="2" fill="none" opacity="0.8">
+    <line x1="200" y1="170" x2="230" y2="170"/>
+    <line x1="200" y1="170" x2="200" y2="200"/>
+    <line x1="400" y1="170" x2="370" y2="170"/>
+    <line x1="400" y1="170" x2="400" y2="200"/>
+    <line x1="200" y1="410" x2="230" y2="410"/>
+    <line x1="200" y1="410" x2="200" y2="380"/>
+    <line x1="400" y1="410" x2="370" y2="410"/>
+    <line x1="400" y1="410" x2="400" y2="380"/>
+  </g>
+  <!-- Sound waves -->
+  <g fill="none" stroke="#A65D3F" stroke-width="2" opacity="0.6">
+    <path d="M 420 280 Q 440 260 420 240"/>
+    <path d="M 430 290 Q 460 260 430 230"/>
+    <path d="M 440 300 Q 480 260 440 220"/>
+  </g>
+  <!-- Title -->
+  <text x="300" y="650" font-family="Georgia, serif" font-size="28" fill="#5C5344" text-anchor="middle" font-style="italic">Ảnh Sống AR</text>
+  <text x="300" y="690" font-family="Arial, sans-serif" font-size="14" fill="#8A8070" text-anchor="middle">Quét ảnh, nghe giọng nói</text>
+</svg>

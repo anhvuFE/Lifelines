@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <filter id="grain5">
+      <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="4" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect fill="#E8D8C0" width="800" height="1000"/>
+  <rect fill="#D8C8B0" x="50" y="50" width="700" height="900" rx="5" filter="url(#grain5)" opacity="0.3"/>
+  <circle cx="400" cy="400" r="150" fill="#B8A898" opacity="0.5"/>
+  <text x="400" y="420" font-family="Georgia, serif" font-size="72" fill="#5C5344" text-anchor="middle">2020</text>
+  <text x="400" y="700" font-family="Georgia, serif" font-size="32" fill="#7A6F60" text-anchor="middle" font-style="italic">Lời nhắn</text>
+  <text x="400" y="750" font-family="Arial, sans-serif" font-size="18" fill="#8A8070" text-anchor="middle">Hiện tại</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect fill="#F7F3EB" width="600" height="800"/>
+  <!-- Book shape -->
+  <rect x="100" y="150" width="400" height="500" fill="#D4C4A8" rx="5"/>
+  <rect x="110" y="160" width="380" height="480" fill="#E8DFD0" rx="3"/>
+  <!-- Book spine -->
+  <rect x="100" y="150" width="30" height="500" fill="#B8A898"/>
+  <!-- Text lines -->
+  <rect x="160" y="250" width="280" height="3" fill="#C4B498" rx="1"/>
+  <rect x="160" y="280" width="200" height="3" fill="#C4B498" rx="1"/>
+  <rect x="160" y="310" width="240" height="3" fill="#C4B498" rx="1"/>
+  <rect x="160" y="340" width="180" height="3" fill="#C4B498" rx="1"/>
+  <!-- Title -->
+  <text x="300" y="450" font-family="Georgia, serif" font-size="28" fill="#5C5344" text-anchor="middle" font-style="italic">Sách Hồi Ức</text>
+  <text x="300" y="490" font-family="Arial, sans-serif" font-size="14" fill="#8A8070" text-anchor="middle">Một đời người, một câu chuyện</text>
+</svg>

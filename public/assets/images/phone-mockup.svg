@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Phone body -->
+  <rect fill="#2C2416" width="300" height="600" rx="40"/>
+  <rect fill="#1A1612" x="10" y="50" width="280" height="500" rx="5"/>
+  <!-- Screen content - photo being scanned -->
+  <rect fill="#D4C4A8" x="30" y="100" width="240" height="300"/>
+  <!-- Photo content -->
+  <circle cx="150" cy="220" r="50" fill="#B8A898"/>
+  <ellipse cx="150" cy="310" rx="60" ry="40" fill="#A89888"/>
+  <text x="150" y="380" font-family="Georgia, serif" font-size="14" fill="#5C5344" text-anchor="middle">1970</text>
+  <!-- AR scan corners -->
+  <g stroke="#A65D3F" stroke-width="3" fill="none">
+    <path d="M 40 110 L 40 140 M 40 110 L 70 110"/>
+    <path d="M 260 110 L 260 140 M 260 110 L 230 110"/>
+    <path d="M 40 390 L 40 360 M 40 390 L 70 390"/>
+    <path d="M 260 390 L 260 360 M 260 390 L 230 390"/>
+  </g>
+  <!-- Audio playing indicator -->
+  <g fill="#A65D3F" transform="translate(100, 440)">
+    <rect x="0" y="15" width="6" height="20" rx="3"/>
+    <rect x="15" y="5" width="6" height="40" rx="3"/>
+    <rect x="30" y="10" width="6" height="30" rx="3"/>
+    <rect x="45" y="0" width="6" height="50" rx="3"/>
+    <rect x="60" y="12" width="6" height="26" rx="3"/>
+    <rect x="75" y="8" width="6" height="34" rx="3"/>
+    <rect x="90" y="18" width="6" height="14" rx="3"/>
+  </g>
+  <!-- Play icon -->
+  <circle cx="150" cy="520" r="25" fill="#D4C4A8"/>
+  <polygon points="143,510 143,530 163,520" fill="#2C2416"/>
+  <!-- Home indicator -->
+  <rect fill="#5C5344" x="110" y="565" width="80" height="5" rx="2"/>
+</svg>
